@@ -22,7 +22,7 @@ public class ProductDTO { //dto para transformar objeto json em objeto dto
         this.price = price;
     }
 
-    public ProductDTO(Product entity) {
+    public ProductDTO(Product entity) { //transforma uma entidade em objeto dto
         id = entity.getId();
         name = entity.getName();
         price = entity.getPrice();
@@ -55,7 +55,7 @@ public class ProductDTO { //dto para transformar objeto json em objeto dto
         this.price = price;
     }
 
-    public List<CategoryDTO> getCategories() { //para a lista usamos somente getter para o dto, nao usamos setter
+    public List<CategoryDTO> getCategories() { //somente getter para a coleção, preferivel nao usar setter
         return categories;
     }
 }
